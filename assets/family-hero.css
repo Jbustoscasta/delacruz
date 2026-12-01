@@ -17,3 +17,20 @@
 .rack-counter{min-width:0}.rack-navigation{margin:0}.rack-arrow{min-width:44px;min-height:44px}
 #rackStage:not(.swiper-initialized) .swiper-wrapper{padding-inline:0}
 @media(max-width:760px){.rack-arrow{min-width:39px;min-height:39px}.rack-counter{min-width:40px}}
+
+/* One photographic cover and one compact signature, shared across breakpoints. */
+.family-hero{position:relative;display:block;margin:20px auto 0;width:calc(100% - 48px);max-width:1600px;isolation:isolate;background:#e8ebdf;overflow:hidden;border-radius:4px}
+.family-photo{display:block;width:100%;aspect-ratio:2.35;position:relative;min-height:440px}
+.family-photo img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:50% 12%}
+.family-copy{position:absolute;left:3.3%;top:50%;transform:translateY(-50%);width:clamp(240px,23vw,340px);padding:26px 26px 23px;gap:12px;background:rgba(251,249,241,.94);border:1px solid #ffffff85;box-shadow:0 12px 40px #1c2b2014;backdrop-filter:blur(12px);border-radius:2px;align-items:flex-start}
+.family-logo{width:150px;max-width:75%;margin:0 0 7px}.family-kicker{font-size:10px;letter-spacing:.11em;text-transform:uppercase;color:#5b6457}
+.family-copy h1{font-size:clamp(38px,3.8vw,60px);line-height:1.04;white-space:normal;letter-spacing:-.04em}.family-copy h1 em{display:inline;color:#73394a}
+.family-copy p{font-size:14px;line-height:1.6;color:#4f584d;margin:0}.family-copy .primary{font-size:12px;min-height:46px;padding:12px 17px;width:100%;margin-top:5px}.family-price{font-size:11px;letter-spacing:.025em;margin:0;align-self:center}
+.rack-demo{padding-top:40px}
+@media(min-width:1500px){.family-photo{aspect-ratio:2.5}}
+@media(max-width:1050px) and (min-width:761px){.family-hero{width:calc(100% - 32px);margin-top:16px}.family-copy{left:2.4%;width:235px;padding:22px;gap:10px}.family-copy h1{font-size:42px}.family-logo{width:130px}.family-photo{aspect-ratio:2.15;min-height:420px;overflow:hidden}.family-photo img{width:calc(100% + 120px);max-width:none;left:-15px;object-position:50% 0%}.family-kicker{font-size:9px}}
+@media(max-width:760px){.family-hero{width:calc(100% - 24px);margin:12px auto 0;padding-bottom:0;background:#f0f0e5;overflow:hidden}.family-photo{min-height:0;aspect-ratio:1672/941;width:100%;margin:0}.family-photo img{position:absolute;width:100%;height:100%;object-fit:contain;inset:0}.family-copy{position:relative;left:auto;top:auto;transform:none;width:calc(100% - 24px);margin:-22px 12px 12px;padding:18px 18px 14px;display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;background:rgba(251,249,241,.97);box-shadow:0 4px 20px #24332d0a;align-items:center}.family-logo{grid-column:1;grid-row:1;width:120px;max-width:100%;margin:0 0 4px}.family-kicker{display:none}.family-copy h1{grid-column:2;grid-row:1/3;font-size:clamp(30px,8.5vw,43px);line-height:1.02;letter-spacing:-.045em;align-self:center;margin:0}.family-copy h1 br{display:initial}.family-copy h1 em{display:inline}.family-copy p{grid-column:1;grid-row:2;font-size:11px;line-height:1.5;margin:0}.family-copy .primary{grid-column:1/-1;width:100%;margin-top:8px;min-height:44px;font-size:12px;padding:10px 14px}.family-price{grid-column:1/-1;align-self:auto;justify-self:center;font-size:10px;margin-top:1px}.rack-demo{padding-top:30px}.rack-heading h2{font-size:33px}.rack-heading .eyebrow{margin-bottom:10px}.rack-heading p{margin-top:8px}}
+@media(max-width:350px){.family-copy{padding:15px 13px 12px;gap:8px 10px}.family-logo{width:102px}.family-copy h1{font-size:30px}.family-copy p{font-size:10px}.family-copy .primary{margin-top:5px}.rack-heading h2{font-size:30px}}
+
+@media(max-width:760px){.family-copy{grid-template-columns:100px minmax(0,1fr);gap:8px 14px}.family-copy h1{font-size:clamp(26px,7.3vw,34px);white-space:nowrap;letter-spacing:-.05em}.family-copy h1 em{display:inline}.family-copy p{font-size:11px}.family-logo{width:100px}.family-copy .primary{margin-top:5px}}
+@media(max-width:350px){.family-copy{grid-template-columns:92px minmax(0,1fr);gap:8px 10px}.family-logo{width:92px}.family-copy h1{font-size:26px}.family-copy p{font-size:10px}}
