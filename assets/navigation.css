@@ -1,0 +1,12 @@
+/* A dedicated section bar keeps navigation visible beside the product story. */
+.nav{box-shadow:0 3px 14px #24332d0a;border-bottom:0}
+.navin{height:78px;grid-template-columns:1fr 180px 1fr}.navin>.brand{grid-column:2;grid-row:1}.nav-actions{grid-column:3;grid-row:1}.menu-mobile{grid-column:1;grid-row:1}
+.navlinks{display:flex;justify-content:center;align-items:center;gap:8px;max-width:none;padding:9px 5%;margin:0;background:#243a31;color:#fff;border-top:1px solid #ffffff20;overflow-x:auto;scrollbar-width:none}
+.navlinks a{flex-shrink:0;min-height:42px;padding:10px 20px;font-size:15px;line-height:22px;font-weight:600;letter-spacing:.015em;border:1px solid #ffffff25;border-radius:4px;transition:background .16s,color .16s,border-color .16s}
+.navlinks a:after{display:none}.navlinks a:hover,.navlinks a:focus-visible{background:#fcfaf6;color:#243a31;border-color:#fcfaf6}.navlinks a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.navlinks a:first-child{background:#fcfaf6;color:#243a31;border-color:#fcfaf6}
+section[id],main[id]{scroll-margin-top:155px}
+.mobile-menu a{font-weight:600}
+@media(max-width:1000px){.navlinks{gap:6px;padding-inline:16px}.navlinks a{padding-inline:14px;font-size:14px}}
+@media(max-width:760px){.navin{height:70px;grid-template-columns:1fr 1.3fr 1fr}.navlinks{display:grid;grid-template-columns:1.04fr 1.15fr 1fr .75fr;gap:4px;padding:7px 10px;overflow:visible}.navlinks a{font-size:12px;padding:8px 4px;min-height:40px;line-height:22px;text-align:center;letter-spacing:0;border-color:#ffffff30}.navlinks a.nav-all,.navlinks a[data-nav]{display:none}.navin>.brand img{width:120px}.mobile-menu:not([hidden]){padding-top:8px;box-shadow:0 8px 15px #24332d12}section[id],main[id]{scroll-margin-top:140px}}
+@media(prefers-reduced-motion:reduce){.navlinks a{transition:none}}
