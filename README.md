@@ -6,10 +6,10 @@ Frontend estático HTML/CSS/JavaScript, servido por GitHub Pages desde main. Sin
 
 ## Diseño
 
-- Carrusel de tres campañas aprobadas: «Un regalo. Muy suyo.», «A juego. A su manera.» y «Su estilo. Su inicial.».
-- Imágenes específicas para escritorio (1920 × 900) y móvil (750 × 1060); las composiciones móviles reorganizan los elementos sin recortar ni recrear las prendas.
+- Portada editorial estática con la foto aprobada de las dos niñas y su conejo de peluche. Logo transparente, texto y llamada a la acción como capas HTML accesibles; la foto no se ha regenerado ni se recorta. Sustituye el antiguo slider de campañas.
+- Cabecera responsive: composición de foto y texto en escritorio y orden vertical en móvil, conservando el encuadre completo de la fotografía.
 - Fotografías originales del catálogo sin sustituciones. Fondos publicitarios generados por separado y fotos originales montadas sobre ellos. Los PNG maestros se verificaron píxel por píxel antes de su optimización web.
-- Reproducción automática cada 7,5 s; controles anterior/siguiente, selectores, pausa, teclado y gestos. Pausa al pasar el ratón, enfocar controles, ocultar la pestaña o abrir un diálogo. Respeta la preferencia de movimiento reducido y conserva la diapositiva anterior si una imagen falla.
+- Debajo de la portada, carrusel de las diez prendas ya diseñadas, con las imágenes y máscaras recuperadas de coverflow-v6.html. Navegación horizontal desde la primera prenda a la izquierda, botones, teclado, arrastre y selección por modelo. Abre la ficha de personalización existente. Swiper 11.2.10 se aloja localmente con su licencia MIT; no depende de un CDN en tiempo de ejecución. Los recursos de la antigua campaña quedan conservados, sin aparecer en portada.
 - Tipografía Noto Serif Display alojada localmente, con licencia incluida. Paleta burdeos, salvia y marfil, catálogo de cuatro columnas en escritorio y dos en móvil, navegación y fichas adaptadas a pantallas pequeñas.
 
 ## Funciones
@@ -29,3 +29,9 @@ Esta web sigue siendo una demostración: no cobra ni crea pedidos reales. Falta 
 ## Actualización de marca y presentación
 
 Logo transparente original en cabecera, pie y banners. Búsqueda sin distinción de acentos por modelo, color, cuello o tejido; filtros combinables, estados vacíos y restablecimiento. Favoritos locales con acceso desde la cabecera. Galería con miniaturas, zoom de fotografía en diálogo nativo y ayuda de talla sin medidas inventadas. Acciones de compra visibles al desplazarse, resumen de selección, foco contenido e inactividad del fondo de los diálogos. Las páginas experimentales del repositorio conservan su interacción y solo reciben la actualización del logotipo. Implementación propia; se consultaron patrones de galería de Shopify Dawn como referencia, sin copiar su código.
+
+## Portada con las dos niñas
+
+Foto de origen: «Hermanas y su conejo de peluche.png», facilitada como creación del otro chat. Se utiliza una copia WebP optimizada del mismo encuadre; no se modifican las niñas, sus rostros ni sus prendas. Texto: «El estilo empieza aquí. Sudaderas con alma de sastrería. Cuellos especiales y su inicial bordada.» Logo PNG/WebP transparente como elemento independiente.
+
+Verificado en navegador: cabecera en escritorio y composición de 390 px, ausencia de desbordamiento de página, carrusel de diez prendas, navegación siguiente y acceso a la ficha del modelo correcto. La tienda y su checkout continúan en modo de demostración.
