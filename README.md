@@ -1,19 +1,27 @@
-# Delacruz Kids · v3 — Cierre de diseño
+# Delacruz Kids · Colección de Navidad
 
-Frontend estático: abrir index.html a través de un servidor HTTP. Las fotografías del catálogo y el logo se incluyen en assets/. No requiere librerías externas. El HTML de demostración independiente se entrega aparte.
+Demo pública: https://jbustoscasta.github.io/delacruz/
 
-## Alcance
-- Catálogo de 10 productos y 20 fotografías del briefing de María del 1/12/2026.
-- Filtros de colección y color; selector de talla 1–2 a 9–10; inicial obligatoria A–Z; previsualización, foto de bordado y detalle del cuello.
-- Selección independiente y compra consecutiva de parejas; bolsa y cálculo de promoción y envío; checkout simulado con resumen por prenda.
-- Marca: logo del briefing inicial; el archivo de la actualización de colores de las 18:23 no pudo descargarse. Sustituir assets/logo.webp por el definitivo.
-- Portada editorial con las fotos originales (pendiente de fotografía lifestyle aprobada, si se quiere usar).
-- Bordado digital orientativo; validar letra, posición, tamaño y color con el taller.
-- Promoción por cada pareja completa: confirmar para pedidos de 3 o más unidades. No se muestra precio anterior ni se promete entrega antes de Navidad sin confirmar.
+Frontend estático HTML/CSS/JavaScript, servido por GitHub Pages desde main. Sin dependencias ni recursos externos en tiempo de ejecución.
+
+## Diseño
+
+- Carrusel de tres campañas aprobadas: «Un regalo. Muy suyo.», «A juego. A su manera.» y «Su estilo. Su inicial.».
+- Imágenes específicas para escritorio (1920 × 900) y móvil (750 × 1060); las composiciones móviles reorganizan los elementos sin recortar ni recrear las prendas.
+- Fotografías originales del catálogo sin sustituciones. Fondos publicitarios generados por separado y fotos originales montadas sobre ellos. Los PNG maestros se verificaron píxel por píxel antes de su optimización web.
+- Reproducción automática cada 7,5 s; controles anterior/siguiente, selectores, pausa, teclado y gestos. Pausa al pasar el ratón, enfocar controles, ocultar la pestaña o abrir un diálogo. Respeta la preferencia de movimiento reducido y conserva la diapositiva anterior si una imagen falla.
+- Tipografía Noto Serif Display alojada localmente, con licencia incluida. Paleta burdeos, salvia y marfil, catálogo de cuatro columnas en escritorio y dos en móvil, navegación y fichas adaptadas a pantallas pequeñas.
+
+## Funciones
+
+Diez modelos, filtros por colección y color, tallas de 1–2 a 9–10, inicial A–Z, previsualización, bordado de referencia y detalle ampliado. Personalización independiente de las parejas, bolsa persistente y checkout simulado. 34,90 € por unidad, 59,90 € por pareja completa; envío gratis desde 49 € tras promociones. Los precios y las condiciones deben validarse antes de vender.
+
+El bordado digital es orientativo. No representa una nueva fotografía del producto. El logotipo es el archivo incluido en el briefing inicial; cualquier sustitución necesita el archivo definitivo.
+
+## Validación de esta actualización
+
+Sintaxis JavaScript, estructura HTML, referencias de archivos, IDs únicos y enlaces internos comprobados. Verificación programática del carrusel (navegación, pausa, teclado y fallo de imágenes) y del flujo de catálogo, filtros, tallas e iniciales obligatorias, personalización independiente, bolsa, promoción, envío y resumen. No se pudo hacer una nueva prueba visual en navegador en esta sesión.
 
 ## Antes de vender
-- Backend de catálogo/stock, precios y promociones validados en servidor; pedidos persistentes; pasarela de pago y webhooks firmados e idempotentes; correo de confirmación al cliente y pedidos@bydelacruz.es; seguimiento y panel de administración protegido.
-- Confirmar titular, datos fiscales, plazos, medidas, políticas y consentimiento si se añade analítica no esencial; no se recaban datos en la simulación. El sitio no está publicado y no tiene pasarela real.
 
-## Pruebas
-Chromium, vista de escritorio y móvil emulada: 10 fichas, filtros por género y color, iniciales y tallas distintas, recomendación a juego, 1 prenda 39,80 € y 2 prendas 59,90 €, resumen de checkout, sin errores JavaScript detectados en el HTML independiente. No se ha probado un pago real.
+Esta web sigue siendo una demostración: no cobra ni crea pedidos reales. Falta integrar catálogo y stock de servidor, pagos, webhooks y pedidos persistentes, correos y administración. Validar datos fiscales, medidas, plazos y textos legales antes del lanzamiento comercial. No introducir datos reales en el checkout de prueba.
