@@ -1,0 +1,441 @@
+window.DELACRUZ_CATALOG = {
+  "version": 1,
+  "settings": {
+    "freeShippingAbove": 49,
+    "shippingDemo": 4.9,
+    "pairPrice": 59.9,
+    "pairEnabled": true
+  },
+  "products": [
+    {
+      "id": "lino",
+      "name": "Lino",
+      "style": "Cuello camisero",
+      "filter": "Niño",
+      "color": "Crudo",
+      "fabric": "Vichy verde claro y blanco",
+      "thread": "#737c62",
+      "sample": "D",
+      "price": 34.9,
+      "pair": "verbena",
+      "active": true,
+      "featured": true,
+      "sizes": [
+        "1–2",
+        "2–3",
+        "3–4",
+        "4–5",
+        "5–6",
+        "6–7",
+        "7–8",
+        "8–9",
+        "9–10"
+      ],
+      "stock": {
+        "1–2": null,
+        "2–3": null,
+        "3–4": null,
+        "4–5": null,
+        "5–6": null,
+        "6–7": null,
+        "7–8": null,
+        "8–9": null,
+        "9–10": null
+      },
+      "plain": "assets/lino-plain.webp",
+      "samplePhoto": "assets/lino-sample.webp",
+      "rackPhoto": "assets/rack-premium/lino.webp",
+      "position": [
+        74,
+        52
+      ]
+    },
+    {
+      "id": "verbena",
+      "name": "Verbena",
+      "style": "Cuello redondo",
+      "filter": "Niña",
+      "color": "Crudo",
+      "fabric": "Katie and Millie",
+      "thread": "#9d4537",
+      "sample": "S",
+      "price": 34.9,
+      "pair": "lino",
+      "active": true,
+      "featured": true,
+      "sizes": [
+        "1–2",
+        "2–3",
+        "3–4",
+        "4–5",
+        "5–6",
+        "6–7",
+        "7–8",
+        "8–9",
+        "9–10"
+      ],
+      "stock": {
+        "1–2": null,
+        "2–3": null,
+        "3–4": null,
+        "4–5": null,
+        "5–6": null,
+        "6–7": null,
+        "7–8": null,
+        "8–9": null,
+        "9–10": null
+      },
+      "plain": "assets/verbena-plain.webp",
+      "samplePhoto": "assets/verbena-sample.webp",
+      "rackPhoto": "assets/rack-premium/verbena.webp",
+      "position": [
+        74,
+        49
+      ]
+    },
+    {
+      "id": "marinero",
+      "name": "Marinero",
+      "style": "Cuello camisero",
+      "filter": "Niño",
+      "color": "Azul marino",
+      "fabric": "Azul grisáceo con rayas dobles",
+      "thread": "#e6d6c6",
+      "sample": "C",
+      "price": 34.9,
+      "pair": "amapola",
+      "active": true,
+      "featured": true,
+      "sizes": [
+        "1–2",
+        "2–3",
+        "3–4",
+        "4–5",
+        "5–6",
+        "6–7",
+        "7–8",
+        "8–9",
+        "9–10"
+      ],
+      "stock": {
+        "1–2": null,
+        "2–3": null,
+        "3–4": null,
+        "4–5": null,
+        "5–6": null,
+        "6–7": null,
+        "7–8": null,
+        "8–9": null,
+        "9–10": null
+      },
+      "plain": "assets/marinero-plain.webp",
+      "samplePhoto": "assets/marinero-sample.webp",
+      "rackPhoto": "assets/rack-premium/marinero.webp",
+      "position": [
+        75,
+        54
+      ]
+    },
+    {
+      "id": "amapola",
+      "name": "Amapola",
+      "style": "Cuello redondo",
+      "filter": "Niña",
+      "color": "Azul marino",
+      "fabric": "Flores rojas y hojas ocres sobre crudo",
+      "thread": "#e6d6c6",
+      "sample": "N",
+      "price": 34.9,
+      "pair": "marinero",
+      "active": true,
+      "featured": true,
+      "sizes": [
+        "1–2",
+        "2–3",
+        "3–4",
+        "4–5",
+        "5–6",
+        "6–7",
+        "7–8",
+        "8–9",
+        "9–10"
+      ],
+      "stock": {
+        "1–2": null,
+        "2–3": null,
+        "3–4": null,
+        "4–5": null,
+        "5–6": null,
+        "6–7": null,
+        "7–8": null,
+        "8–9": null,
+        "9–10": null
+      },
+      "plain": "assets/amapola-plain.webp",
+      "samplePhoto": "assets/amapola-sample.webp",
+      "rackPhoto": "assets/rack-premium/amapola.webp",
+      "position": [
+        76,
+        50
+      ]
+    },
+    {
+      "id": "sevilla",
+      "name": "Sevilla",
+      "style": "Cuello camisero",
+      "filter": "Niño",
+      "color": "Burdeos",
+      "fabric": "Vichy rojo y blanco",
+      "thread": "#e8c6b5",
+      "sample": "B",
+      "price": 34.9,
+      "pair": "grosella",
+      "active": true,
+      "featured": true,
+      "sizes": [
+        "1–2",
+        "2–3",
+        "3–4",
+        "4–5",
+        "5–6",
+        "6–7",
+        "7–8",
+        "8–9",
+        "9–10"
+      ],
+      "stock": {
+        "1–2": null,
+        "2–3": null,
+        "3–4": null,
+        "4–5": null,
+        "5–6": null,
+        "6–7": null,
+        "7–8": null,
+        "8–9": null,
+        "9–10": null
+      },
+      "plain": "assets/sevilla-plain.webp",
+      "samplePhoto": "assets/sevilla-sample.webp",
+      "rackPhoto": "assets/rack-premium/sevilla.webp",
+      "position": [
+        74,
+        48
+      ]
+    },
+    {
+      "id": "grosella",
+      "name": "Grosella",
+      "style": "Cuello redondo",
+      "filter": "Niña",
+      "color": "Burdeos",
+      "fabric": "Annabella",
+      "thread": "#e8c6b5",
+      "sample": "M",
+      "price": 34.9,
+      "pair": "sevilla",
+      "active": true,
+      "featured": true,
+      "sizes": [
+        "1–2",
+        "2–3",
+        "3–4",
+        "4–5",
+        "5–6",
+        "6–7",
+        "7–8",
+        "8–9",
+        "9–10"
+      ],
+      "stock": {
+        "1–2": null,
+        "2–3": null,
+        "3–4": null,
+        "4–5": null,
+        "5–6": null,
+        "6–7": null,
+        "7–8": null,
+        "8–9": null,
+        "9–10": null
+      },
+      "plain": "assets/grosella-plain.webp",
+      "samplePhoto": "assets/grosella-sample.webp",
+      "rackPhoto": "assets/rack-premium/grosella.webp",
+      "position": [
+        75,
+        50
+      ]
+    },
+    {
+      "id": "limonero",
+      "name": "Limonero",
+      "style": "Cuello camisero",
+      "filter": "Niño",
+      "color": "Amarillo pastel",
+      "fabric": "Rayas anaranjadas y blancas",
+      "thread": "#a77746",
+      "sample": "A",
+      "price": 34.9,
+      "pair": "leonor",
+      "active": true,
+      "featured": true,
+      "sizes": [
+        "1–2",
+        "2–3",
+        "3–4",
+        "4–5",
+        "5–6",
+        "6–7",
+        "7–8",
+        "8–9",
+        "9–10"
+      ],
+      "stock": {
+        "1–2": null,
+        "2–3": null,
+        "3–4": null,
+        "4–5": null,
+        "5–6": null,
+        "6–7": null,
+        "7–8": null,
+        "8–9": null,
+        "9–10": null
+      },
+      "plain": "assets/limonero-plain.webp",
+      "samplePhoto": "assets/limonero-sample.webp",
+      "rackPhoto": "assets/rack-premium/limonero.webp",
+      "position": [
+        74,
+        53
+      ]
+    },
+    {
+      "id": "leonor",
+      "name": "Leonor",
+      "style": "Cuello redondo",
+      "filter": "Niña",
+      "color": "Amarillo pastel",
+      "fabric": "Dora Daisy",
+      "thread": "#ad6854",
+      "sample": "L",
+      "price": 34.9,
+      "pair": "limonero",
+      "active": true,
+      "featured": true,
+      "sizes": [
+        "1–2",
+        "2–3",
+        "3–4",
+        "4–5",
+        "5–6",
+        "6–7",
+        "7–8",
+        "8–9",
+        "9–10"
+      ],
+      "stock": {
+        "1–2": null,
+        "2–3": null,
+        "3–4": null,
+        "4–5": null,
+        "5–6": null,
+        "6–7": null,
+        "7–8": null,
+        "8–9": null,
+        "9–10": null
+      },
+      "plain": "assets/leonor-plain.webp",
+      "samplePhoto": "assets/leonor-sample.webp",
+      "rackPhoto": "assets/rack-premium/leonor.webp",
+      "position": [
+        74,
+        51
+      ]
+    },
+    {
+      "id": "nenufar",
+      "name": "Nenúfar",
+      "style": "Cuello camisero",
+      "filter": "Niño",
+      "color": "Verde agua",
+      "fabric": "Rayas finas celestes y blancas",
+      "thread": "#e9dfc6",
+      "sample": "E",
+      "price": 34.9,
+      "pair": "olivia",
+      "active": true,
+      "featured": true,
+      "sizes": [
+        "1–2",
+        "2–3",
+        "3–4",
+        "4–5",
+        "5–6",
+        "6–7",
+        "7–8",
+        "8–9",
+        "9–10"
+      ],
+      "stock": {
+        "1–2": null,
+        "2–3": null,
+        "3–4": null,
+        "4–5": null,
+        "5–6": null,
+        "6–7": null,
+        "7–8": null,
+        "8–9": null,
+        "9–10": null
+      },
+      "plain": "assets/nenufar-plain.webp",
+      "samplePhoto": "assets/nenufar-sample.webp",
+      "rackPhoto": "assets/rack-premium/nenufar.webp",
+      "position": [
+        73,
+        51
+      ]
+    },
+    {
+      "id": "olivia",
+      "name": "Olivia",
+      "style": "Cuello redondo",
+      "filter": "Niña",
+      "color": "Verde agua",
+      "fabric": "Georgina Rose",
+      "thread": "#e9dfc6",
+      "sample": "V",
+      "price": 34.9,
+      "pair": "nenufar",
+      "active": true,
+      "featured": true,
+      "sizes": [
+        "1–2",
+        "2–3",
+        "3–4",
+        "4–5",
+        "5–6",
+        "6–7",
+        "7–8",
+        "8–9",
+        "9–10"
+      ],
+      "stock": {
+        "1–2": null,
+        "2–3": null,
+        "3–4": null,
+        "4–5": null,
+        "5–6": null,
+        "6–7": null,
+        "7–8": null,
+        "8–9": null,
+        "9–10": null
+      },
+      "plain": "assets/olivia-plain.webp",
+      "samplePhoto": "assets/olivia-sample.webp",
+      "rackPhoto": "assets/rack-premium/olivia.webp",
+      "position": [
+        75,
+        50
+      ]
+    }
+  ]
+};
