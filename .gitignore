@@ -1,0 +1,10 @@
+
+# Private runtime and credentials
+node_modules/
+.private-data/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
