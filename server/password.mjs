@@ -1,0 +1,2 @@
+import {scryptSync,randomBytes} from 'node:crypto';import {createInterface} from 'node:readline/promises';
+const rl=createInterface({input:process.stdin,output:process.stdout});const p=await rl.question('Contraseña nueva (mínimo 14 caracteres; se muestra al escribir): ');rl.close();if(p.length<14)throw Error('Contraseña demasiado corta');const salt=randomBytes(16).toString('hex');console.log(salt+':'+scryptSync(p,salt,64).toString('hex'));
