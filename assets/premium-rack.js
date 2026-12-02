@@ -1,7 +1,7 @@
 // Gallery from sudaderas-premium.html, with its original transparent images.
 (()=>{
 
-const items=[{"id": "lino", "name": "Lino", "color": "Crudo", "style": "Cuello camisero", "letter": "D", "src": "assets/rack-premium/lino.webp"}, {"id": "verbena", "name": "Verbena", "color": "Crudo", "style": "Cuello redondo", "letter": "S", "src": "assets/rack-premium/verbena.webp"}, {"id": "marinero", "name": "Marinero", "color": "Azul marino", "style": "Cuello camisero", "letter": "C", "src": "assets/rack-premium/marinero.webp"}, {"id": "amapola", "name": "Amapola", "color": "Azul marino", "style": "Cuello redondo", "letter": "N", "src": "assets/rack-premium/amapola.webp"}, {"id": "sevilla", "name": "Sevilla", "color": "Burdeos", "style": "Cuello camisero", "letter": "B", "src": "assets/rack-premium/sevilla.webp"}, {"id": "grosella", "name": "Grosella", "color": "Burdeos", "style": "Cuello redondo", "letter": "M", "src": "assets/rack-premium/grosella.webp"}, {"id": "limonero", "name": "Limonero", "color": "Amarillo pastel", "style": "Cuello camisero", "letter": "A", "src": "assets/rack-premium/limonero.webp"}, {"id": "leonor", "name": "Leonor", "color": "Amarillo pastel", "style": "Cuello redondo", "letter": "L", "src": "assets/rack-premium/leonor.webp"}, {"id": "nenufar", "name": "Nenúfar", "color": "Verde agua", "style": "Cuello camisero", "letter": "E", "src": "assets/rack-premium/nenufar.webp"}, {"id": "olivia", "name": "Olivia", "color": "Verde agua", "style": "Cuello redondo", "letter": "V", "src": "assets/rack-premium/olivia.webp"}];
+const items=products.filter(p=>p.featured!==false).map(p=>({...p,letter:p.sample,src:photo(p,'rackPhoto')})); if(!items.length){document.getElementById('perchero').hidden=true;return;} document.querySelector('.pr-meta-top').textContent=items.length+' modelos · Desliza para descubrir';
 const colors={'Crudo':'#e7dcc2','Azul marino':'#23394c','Burdeos':'#7d3640','Amarillo pastel':'#e8d37c','Verde agua':'#aacaba'};
 const track=document.getElementById('pr-track');
 const swatches=document.getElementById('pr-swatches');
@@ -17,7 +17,7 @@ items.forEach((item,i)=>{
   const slide=document.createElement('article');
   slide.className='pr-slide'+(i===0?' pr-is-active':'');
   slide.dataset.index=i;
-  slide.innerHTML=`<button class="pr-card" aria-label="Ver ${item.name}"><div class="pr-photo"><img src="${item.src}" alt="${item.name} · ${item.color}"></div><div class="pr-mini"><strong>${item.name}</strong><span>${item.style} · ${item.color}</span><small>Inicial bordada: ${item.letter}</small></div></button>`;
+  slide.innerHTML=`<button class="pr-card" aria-label="Ver ${esc(item.name)}"><div class="pr-photo"><img src="${esc(item.src)}" alt="${esc(item.name)} · ${esc(item.color)}"></div><div class="pr-mini"><strong>${esc(item.name)}</strong><span>${esc(item.style)} · ${esc(item.color)}</span><small>Inicial bordada: ${esc(item.letter)}</small></div></button>`;
   slide.querySelector('.pr-card').addEventListener('click',()=>go(i));
   track.appendChild(slide);
   const dot=document.createElement('button');
@@ -31,8 +31,8 @@ function updateUI(){
   slides.forEach((s,i)=>s.classList.toggle('pr-is-active', i===active));
   [...swatches.children].forEach((d,i)=>d.setAttribute('aria-current', i===active ? 'true' : 'false'));
   const item=items[active];
-  nameEl.textContent=item.name;
-  metaEl.textContent=`${item.style} · ${item.color}`;
+  nameEl.textContent=item.name;document.querySelector('.pr-price').textContent=money(item.price)+' · Inicial bordada incluida';
+  metaEl.textContent=`${esc(item.style)} · ${esc(item.color)}`;
   counterEl.textContent=`${String(active+1).padStart(2,'0')} / ${String(items.length).padStart(2,'0')}`;
   progressBar.style.width=`${((active+1)/items.length)*100}%`;
   prevBtn.disabled=active===0;
