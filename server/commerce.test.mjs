@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {quote,customer} from './commerce.mjs';
+const catalog={products:[{id:'a',name:'A',price:34.9,sizes:['1–2'],stock:{'1–2':2}},{id:'b',name:'B',price:49,sizes:['1–2']}],settings:{pairEnabled:true,pairPrice:59.9,freeShippingAbove:49,shippingDemo:4.9}};
+const a={id:'a',size:'1–2',letter:'A',qty:1};
+test('single item and shipping',()=>assert.equal(quote(catalog,[a]).total,3980));
+test('pair price',()=>assert.equal(quote(catalog,[{...a,qty:2}]).total,5990));
+test('mixed prices and ignored client price',()=>assert.equal(quote(catalog,[a,{...a,id:'b',price:1}]).total,5990));
+test('stock manual ceiling across initials',()=>assert.throws(()=>quote(catalog,[{...a,qty:2},{...a,letter:'B'}])));
+test('invalid initial, hidden product, invalid qty',()=>{for(const x of [{...a,letter:''},{...a,qty:-1},{...a,id:'hidden'}])assert.throws(()=>quote(catalog,[x]));});
+test('no promotion surcharge',()=>{const c=structuredClone(catalog);c.products[0].price=20;assert.equal(quote(c,[{...a,qty:2}]).subtotal,4000)});
+test('customer validation',()=>assert.throws(()=>customer({email:'fake'})));
