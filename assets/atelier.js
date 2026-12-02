@@ -37,7 +37,7 @@
     const labels = {custom:'Tu inicial', sample:'Bordado real', detail:'El cuello'};
     $('galleryTabs').querySelectorAll('[data-view]').forEach(button => {
       const sample = button.dataset.view !== 'custom';
-      button.innerHTML = `<span class="gallery-thumb ${button.dataset.view==='detail'?'neck-thumb':''}"><img src="assets/${selected.id}-${sample?'sample':'plain'}.webp" alt="" width="1100" height="1100"></span><span>${labels[button.dataset.view]}</span>`;
+      button.innerHTML = `<span class="gallery-thumb ${button.dataset.view==='detail'?'neck-thumb':''}"><img src="${esc(photo(selected,sample?'samplePhoto':'plain'))}" alt="" width="1100" height="1100"></span><span>${labels[button.dataset.view]}</span>`;
     });
     updateSelection();
   };
