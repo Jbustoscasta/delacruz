@@ -1,0 +1,18 @@
+{
+  "name": "delacruz-kids",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server/app.mjs",
+    "test": "node --test server/commerce.test.mjs",
+    "password": "node server/password.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "stripe": "^18.5.0"
+  }
+}
